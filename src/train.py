@@ -115,11 +115,12 @@ PATIENCE = SEARCH_PATIENCE
 MIN_DELTA = 1e-4                 # minimum val_loss improvement that resets patience
 
 # Duration ablation (Phase 4): do the models improve with more epochs?
-# The final training of one representative model per paradigm is repeated
+# The final training of seven of the eight models (all except EfficientNet-B0,
+# which is covered by the 50-epoch runs of Appendix A) is repeated
 # with twice the epochs and the full cosine schedule, without early stopping
 # (the best validation epoch is still kept). The same seeds as in Phase 2 are
 # used, for a paired comparison.
-ABLATION_MODELS = ["resnet50", "swin_tiny", "densenet121", "xception", "vit_base"]
+ABLATION_MODELS = ["resnet50","swin_tiny","densenet121","xception","vit_base","maxvit_tiny","convnext_tiny"]
 ABLATION_EPOCHS = 30
 ABLATION_PATIENCE = ABLATION_EPOCHS      # no early stopping
 ABLATION_SEEDS = SEEDS[:2]

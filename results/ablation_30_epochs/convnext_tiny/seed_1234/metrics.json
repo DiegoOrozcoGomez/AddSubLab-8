@@ -1,0 +1,317 @@
+{
+  "model": "convnext_tiny",
+  "timm": "convnext_tiny.fb_in1k",
+  "category": "Modernized CNN",
+  "seed": 1234,
+  "max_epochs": 30,
+  "patience": 30,
+  "hyperparameters": {
+    "lr": 0.0003728160826604057,
+    "weight_decay": 0.01,
+    "label_smoothing": 0.0
+  },
+  "input_size": [
+    3,
+    224,
+    224
+  ],
+  "interpolation": "bicubic",
+  "micro_batch": 32,
+  "gradient_accumulation": 1,
+  "best_epoch": 27,
+  "epochs_trained": 30,
+  "stop_reason": "maximum epochs",
+  "training_time_s": 1359.9366860998562,
+  "test_evaluation_time_s": 2.087933599948883,
+  "test_metrics": {
+    "accuracy": 0.97,
+    "precision_macro": 0.97453817309327,
+    "recall_macro": 0.97,
+    "f1_macro": 0.9701475593324995,
+    "precision_weighted": 0.97453817309327,
+    "recall_weighted": 0.97,
+    "f1_weighted": 0.9701475593324995,
+    "mcc": 0.9663695683982132,
+    "kappa": 0.9657142857142857,
+    "roc_auc_ovr_macro": 0.9999994285714285,
+    "ece": 0.011706638537347274,
+    "per_class": {
+      "delta_3d_printer": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 500
+      },
+      "fdm_3d_printer_1": {
+        "precision": 0.8291873963515755,
+        "recall": 1.0,
+        "f1": 0.9066183136899365,
+        "support": 500
+      },
+      "fdm_3d_printer_2": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 500
+      },
+      "resin_3d_printer": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 500
+      },
+      "bench_drill": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 500
+      },
+      "mini_cnc_router": {
+        "precision": 0.9671179883945842,
+        "recall": 1.0,
+        "f1": 0.983284169124877,
+        "support": 500
+      },
+      "mini_metal_horizontal_milling_machine": {
+        "precision": 1.0,
+        "recall": 0.922,
+        "f1": 0.959417273673257,
+        "support": 500
+      },
+      "mini_metal_lathe": {
+        "precision": 1.0,
+        "recall": 0.838,
+        "f1": 0.911860718171926,
+        "support": 500
+      }
+    },
+    "confusion_matrix": [
+      [
+        500,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        500,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        500,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        500,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        500,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        500,
+        0,
+        0
+      ],
+      [
+        0,
+        39,
+        0,
+        0,
+        0,
+        0,
+        461,
+        0
+      ],
+      [
+        0,
+        64,
+        0,
+        0,
+        0,
+        17,
+        0,
+        419
+      ]
+    ]
+  },
+  "validation_metrics": {
+    "accuracy": 0.99546875,
+    "precision_macro": 0.9955964036353708,
+    "recall_macro": 0.99546875,
+    "f1_macro": 0.995467694974943,
+    "precision_weighted": 0.9955964036353708,
+    "recall_weighted": 0.99546875,
+    "f1_weighted": 0.9954676949749429,
+    "mcc": 0.9948402485510198,
+    "kappa": 0.9948214285714285,
+    "roc_auc_ovr_macro": 0.9999946428571429,
+    "ece": 0.005841297460719942,
+    "per_class": {
+      "delta_3d_printer": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 800
+      },
+      "fdm_3d_printer_1": {
+        "precision": 0.9673518742442564,
+        "recall": 1.0,
+        "f1": 0.9834050399508297,
+        "support": 800
+      },
+      "fdm_3d_printer_2": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 800
+      },
+      "resin_3d_printer": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 800
+      },
+      "bench_drill": {
+        "precision": 0.9974193548387097,
+        "recall": 0.96625,
+        "f1": 0.9815873015873016,
+        "support": 800
+      },
+      "mini_cnc_router": {
+        "precision": 1.0,
+        "recall": 0.99875,
+        "f1": 0.9993746091307066,
+        "support": 800
+      },
+      "mini_metal_horizontal_milling_machine": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 800
+      },
+      "mini_metal_lathe": {
+        "precision": 1.0,
+        "recall": 0.99875,
+        "f1": 0.9993746091307066,
+        "support": 800
+      }
+    },
+    "confusion_matrix": [
+      [
+        800,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        800,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        800,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        800,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        27,
+        0,
+        0,
+        773,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        799,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        800,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        799
+      ]
+    ]
+  },
+  "end_date": "2026-12-10T09:17:07"
+}

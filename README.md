@@ -99,7 +99,7 @@ requirements.txt
 |`video_mapping/`|source video of every image, frame counts, and per-video summary|
 |`revision_analysis/`|video-level results and bootstrap tests, per-epoch results, relocated-class F1|
 |`analysis_unified/error_tables/`|per-image and per-class error tables of the 80 runs|
-|`ablation_30_epochs/`|duration ablation: 30 epochs without early stopping (5 models, 2 seeds)|
+|`ablation_30_epochs/`|duration ablation: 30 epochs without early stopping (7 models, 2 seeds)|
 |`protocol_50_epochs/`|supplementary runs with a 50-epoch schedule (see the note below)|
 |`efficiency/`, `efficiency.csv`|parameters, FLOPs, latency, and throughput|
 |`test_summary*.csv`, `ablation_30_epochs_comparison.csv`|summary tables|
@@ -191,7 +191,7 @@ provided in `results/video_mapping/`.
 
 On the hardware above, the hyperparameter search (96 trials) took about 16 h
 of training time, the 80 final runs about 20 h (13.8 h up to the selected
-epochs), and the duration ablation (10 runs) about 5 h.
+epochs), and the duration ablation (14 runs) about 7.3 h.
 
 ### Figure numbering
 

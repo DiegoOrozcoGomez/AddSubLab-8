@@ -76,7 +76,9 @@
       "swin_tiny",
       "densenet121",
       "xception",
-      "vit_base"
+      "vit_base",
+      "maxvit_tiny",
+      "convnext_tiny"
     ],
     "max_epochs": 30,
     "patience": 30,

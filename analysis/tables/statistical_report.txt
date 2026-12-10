@@ -38,8 +38,8 @@ EfficientNet-B0  ECE 0.1461 -> 0.0817   T = 0.10
 ViT-B/16         ECE 0.0932 -> 0.1214   T = 0.71
 
 === ablation_30_epochs: paired comparison with the 15-epoch protocol ===
-Pairs: 10; mean F1 difference = -0.60 points (median -0.12)
-Wilcoxon signed-rank: W = 21.0, p = 0.5566
+Pairs: 14; mean F1 difference = -0.63 points (median -0.14)
+Wilcoxon signed-rank: W = 29.0, p = 0.2489
 
 === protocol_50_epochs: paired comparison with the 15-epoch protocol ===
 Pairs: 14; mean F1 difference = -0.82 points (median +0.00)
